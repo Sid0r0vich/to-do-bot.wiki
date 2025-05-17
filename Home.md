@@ -50,13 +50,13 @@ has_notification — флаг уведомления
 
 ## API Эндпоинты:
 
-- POST /tasks — создать задачу
+- POST /tasks — создать задачу [JSON с полями: user_id, text, day, notify_at]
 
-- GET /tasks — получить задачи пользователя
+- GET /tasks — получить задачи пользователя [user_id, day в query-параметрах]
 
 - GET /notifications/pending — получить задачи с уведомлениями
 
-- POST /notifications/:id/mark-sent — отметить уведомление отправленным
+- POST /notifications/:id/mark-sent — отметить уведомление отправленным [task id в URL]
 
 
 ## Масштабирование:

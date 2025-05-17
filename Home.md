@@ -35,28 +35,28 @@
 
  Таблица tasks:
 
-id — уникальный ID задачи. 
+id — уникальный ID задачи
 
-user_id — ID пользователя.
+user_id — ID пользователя
 
-text — текст задачи.
+text — текст задачи
 
-day — день задачи.
+day — день задачи
 
-notify_at — время уведомления (опционально).
+notify_at — время уведомления (опционально)
 
-has_notification — флаг уведомления.
+has_notification — флаг уведомления
 
 
 ## API Эндпоинты:
 
-- POST /tasks — создать задачу.
+- POST /tasks — создать задачу
 
-- GET /tasks — получить задачи пользователя.
+- GET /tasks — получить задачи пользователя
 
-- GET /notifications/pending — получить задачи с уведомлениями.
+- GET /notifications/pending — получить задачи с уведомлениями
 
-- POST /notifications/:id/mark-sent — отметить уведомление отправленным.
+- POST /notifications/:id/mark-sent — отметить уведомление отправленным
 
 
 ## Масштабирование:
